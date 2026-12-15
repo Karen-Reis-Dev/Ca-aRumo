@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato e Dúvidas | Caça Rumo – Feira de Profissões</title>
+  <meta name="description" content="Tire suas dúvidas sobre a Caça Rumo, feira de profissões e orientação de carreira. Envie sua pergunta pelo formulário de contato." />
+  <meta name="keywords" content="contato feira de profissões, dúvidas orientação profissional, Caça Rumo" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="Caça Rumo - Página inicial">
+        <span class="logo__icon" aria-hidden="true">🎓</span>
+        <span class="logo__text">Caça <strong>Rumo</strong></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Início</a></li>
+          <li><a class="nav__link" href="index.html#areas">Áreas</a></li>
+          <li><a class="nav__link" href="programacao.html">Programação</a></li>
+          <li><a class="nav__link" href="index.html#profissionais">Profissionais</a></li>
+          <li><a class="nav__link" href="index.html#inscricao">Inscrições</a></li>
+          <li><a class="nav__link nav__link--cta is-active" href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="hero__eyebrow">Fale com a organização</p>
+        <h1 class="page-hero__title">Contato e Dúvidas</h1>
+        <p class="page-hero__subtitle">
+          Tem alguma pergunta sobre a feira, inscrições ou palestras? Envie sua dúvida
+          e nossa equipe responderá por e-mail.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <!-- Formulário de dúvidas -->
+        <div class="contact-card">
+          <h2 class="section__title section__title--sm">Envie sua dúvida</h2>
+          <form class="form" id="formContato" novalidate>
+            <div class="form__group">
+              <label for="cNome">Nome *</label>
+              <input type="text" id="cNome" name="nome" placeholder="Seu nome" required minlength="3" />
+              <small class="form__error" data-error-for="cNome"></small>
+            </div>
+
+            <div class="form__group">
+              <label for="cEmail">E-mail *</label>
+              <input type="email" id="cEmail" name="email" placeholder="seu@email.com" required />
+              <small class="form__error" data-error-for="cEmail"></small>
+            </div>
+
+            <div class="form__group">
+              <label for="cAssunto">Assunto *</label>
+              <select id="cAssunto" name="assunto" required>
+                <option value="">Selecione</option>
+                <option>Inscrições</option>
+                <option>Programação</option>
+                <option>Palestrantes</option>
+                <option>Parcerias e patrocínio</option>
+                <option>Outros</option>
+              </select>
+              <small class="form__error" data-error-for="cAssunto"></small>
+            </div>
+
+            <div class="form__group">
+              <label for="cMensagem">Mensagem *</label>
+              <textarea id="cMensagem" name="mensagem" rows="5" placeholder="Escreva sua dúvida..." required minlength="10"></textarea>
+              <small class="form__error" data-error-for="cMensagem"></small>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Enviar mensagem</button>
+            <p class="form__feedback" id="feedbackContato" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <!-- Informações -->
+        <aside class="contact-info">
+          <div class="contact-card">
+            <h2 class="section__title section__title--sm">Informações do evento</h2>
+            <ul class="info-list">
+              <li><strong>📅 Data:</strong> 15 a 17 de outubro de 2025</li>
+              <li><strong>🕒 Horário:</strong> 8h às 18h</li>
+              <li><strong>📍 Local:</strong> Centro de Convenções – Belo Horizonte/MG</li>
+              <li><strong>💰 Entrada:</strong> Gratuita (mediante inscrição)</li>
+              <li><strong>🎯 Público:</strong> Estudantes de 15 a 25 anos</li>
+            </ul>
+          </div>
+
+          <div class="contact-card">
+            <h2 class="section__title section__title--sm">Canais de atendimento</h2>
+            <ul class="info-list">
+              <li>📧 contato@cacarumo.com.br</li>
+              <li>📞 (31) 3333-0000</li>
+              <li>💬 WhatsApp (31) 99999-9999</li>
+              <li>📷 Instagram @cacarumo</li>
+              <li>▶️ YouTube /cacarumo</li>
+            </ul>
+            <p class="contact-info__note">
+              Atendimento de segunda a sexta, das 9h às 17h.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <h3 class="footer__title">Caça Rumo</h3>
+        <p>Feira de Profissões e Orientação de Carreira.</p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Redes Sociais</h3>
+        <ul class="footer__list">
+          <li><a href="#">📷 Instagram @cacarumo</a></li>
+          <li><a href="#">▶️ YouTube /cacarumo</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Contato</h3>
+        <ul class="footer__list">
+          <li>📧 contato@cacarumo.com.br</li>
+          <li>📞 (31) 3333-0000</li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Informações</h3>
+        <ul class="footer__list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="programacao.html">Programação</a></li>
+          <li><a href="index.html#inscricao">Inscrições</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Caça Rumo — Projeto acadêmico de Feira de Profissões.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

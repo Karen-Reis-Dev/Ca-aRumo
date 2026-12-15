@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programação | Caça Rumo – Feira de Profissões</title>
+  <meta name="description" content="Confira a programação completa da Caça Rumo: horários de palestras, oficinas, feira de universidades e apresentações de profissionais convidados." />
+  <meta name="keywords" content="programação feira de profissões, palestras, oficinas, orientação profissional, Caça Rumo" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="Caça Rumo - Página inicial">
+        <span class="logo__icon" aria-hidden="true">🎓</span>
+        <span class="logo__text">Caça <strong>Rumo</strong></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Início</a></li>
+          <li><a class="nav__link" href="index.html#areas">Áreas</a></li>
+          <li><a class="nav__link is-active" href="programacao.html">Programação</a></li>
+          <li><a class="nav__link" href="index.html#profissionais">Profissionais</a></li>
+          <li><a class="nav__link" href="index.html#inscricao">Inscrições</a></li>
+          <li><a class="nav__link nav__link--cta" href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="hero__eyebrow">Caça Rumo · 15 a 17 de outubro de 2025</p>
+        <h1 class="page-hero__title">Programação da Feira</h1>
+        <p class="page-hero__subtitle">
+          Palestras, oficinas e apresentações organizadas por dia. Escolha as atividades
+          que mais combinam com seus interesses.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Filtros por área -->
+        <div class="filters" role="tablist" aria-label="Filtrar programação por área">
+          <button class="filter is-active" data-filter="todos">Todos</button>
+          <button class="filter" data-filter="saude">Saúde</button>
+          <button class="filter" data-filter="tecnologia">Tecnologia</button>
+          <button class="filter" data-filter="educacao">Educação</button>
+          <button class="filter" data-filter="gestao">Gestão</button>
+        </div>
+
+        <div class="timeline" id="timeline">
+          <!-- Dia 1 -->
+          <article class="timeline__day">
+            <h2 class="timeline__date">Dia 1 — 15/10 (quarta-feira)</h2>
+            <ul class="timeline__list">
+              <li class="timeline__item" data-area="todos">
+                <span class="timeline__time">09h00</span>
+                <div>
+                  <h3>Abertura oficial</h3>
+                  <p>Boas-vindas dos organizadores e apresentação da feira.</p>
+                </div>
+              </li>
+              <li class="timeline__item" data-area="tecnologia">
+                <span class="timeline__time">10h00</span>
+                <div>
+                  <h3>Palestra: Profissões do Futuro</h3>
+                  <p>Rafael Mendes — Tecnologia e carreiras emergentes.</p>
+                </div>
+              </li>
+              <li class="timeline__item" data-area="saude">
+                <span class="timeline__time">14h00</span>
+                <div>
+                  <h3>Oficina: Teste Vocacional</h3>
+                  <p>Dra. Mariana Lopes — autoconhecimento e escolha profissional.</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Dia 2 -->
+          <article class="timeline__day">
+            <h2 class="timeline__date">Dia 2 — 16/10 (quinta-feira)</h2>
+            <ul class="timeline__list">
+              <li class="timeline__item" data-area="saude">
+                <span class="timeline__time">09h00</span>
+                <div>
+                  <h3>Mesa redonda: Carreiras na Saúde</h3>
+                  <p>Rotina, especialidades e mercado de trabalho.</p>
+                </div>
+              </li>
+              <li class="timeline__item" data-area="educacao">
+                <span class="timeline__time">11h00</span>
+                <div>
+                  <h3>Feira de Universidades</h3>
+                  <p>Prof.ª Juliana Costa — licenciaturas e oportunidades na educação.</p>
+                </div>
+              </li>
+              <li class="timeline__item" data-area="gestao">
+                <span class="timeline__time">15h00</span>
+                <div>
+                  <h3>Oficina: Empreendedorismo e Negócios</h3>
+                  <p>Carlos Eduardo — perfil empreendedor e gestão.</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Dia 3 -->
+          <article class="timeline__day">
+            <h2 class="timeline__date">Dia 3 — 17/10 (sexta-feira)</h2>
+            <ul class="timeline__list">
+              <li class="timeline__item" data-area="todos">
+                <span class="timeline__time">09h00</span>
+                <div>
+                  <h3>Como escolher um curso superior</h3>
+                  <p>Orientação prática para vestibular e escolha de faculdade.</p>
+                </div>
+              </li>
+              <li class="timeline__item" data-area="todos">
+                <span class="timeline__time">11h00</span>
+                <div>
+                  <h3>Depoimentos de universitários</h3>
+                  <p>Estudantes contam como foi o processo de decisão.</p>
+                </div>
+              </li>
+              <li class="timeline__item" data-area="todos">
+                <span class="timeline__time">16h00</span>
+                <div>
+                  <h3>Encerramento e sorteios</h3>
+                  <p>Premiação dos participantes e agradecimentos.</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="timeline__empty" id="timelineEmpty" hidden>Nenhuma atividade encontrada para esta área.</p>
+
+        <div class="center">
+          <a href="index.html#inscricao" class="btn btn--primary">Quero me inscrever →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <h3 class="footer__title">Caça Rumo</h3>
+        <p>Feira de Profissões e Orientação de Carreira. Informação para decisões mais conscientes.</p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Redes Sociais</h3>
+        <ul class="footer__list">
+          <li><a href="#">📷 Instagram @cacarumo</a></li>
+          <li><a href="#">▶️ YouTube /cacarumo</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Contato</h3>
+        <ul class="footer__list">
+          <li>📧 contato@cacarumo.com.br</li>
+          <li>📞 (31) 3333-0000</li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Informações</h3>
+        <ul class="footer__list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="index.html#inscricao">Inscrições</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Caça Rumo — Projeto acadêmico de Feira de Profissões.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
